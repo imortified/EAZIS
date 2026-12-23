@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Синтез речи FR · Лабораторная № 8</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="{{ url_for('index') }}">Синтез речи</a>
+      <nav aria-label="Разделы страницы"><a href="#editor">Синтез</a><a href="#examples">Примеры</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-head">
+      <h1>Синтез французской речи</h1>
+      <p>Озвучивание сочинений по литературе</p>
+    </div>
+    <form id="editor" class="workspace" action="{{ url_for('synthesize') }}" method="post">
+      <section class="card editor" aria-labelledby="text-heading">
+        <h2 id="text-heading"><label for="text">Текст на французском</label></h2>
+        <textarea id="text" name="text" lang="fr" spellcheck="false" maxlength="{{ max_length }}" required aria-describedby="text-count" placeholder="Saisissez un texte en français…"></textarea>
+        <div class="editor-footer">
+          <button type="button" class="text-button" id="clear">Очистить</button>
+          <span id="text-count" class="muted">0 / {{ max_length }}</span>
+        </div>
+      </section>
+      <section class="card settings" aria-labelledby="settings-heading">
+        <h2 id="settings-heading">Настройки</h2>
+        <label for="speaker">Голос диктора</label>
+        <select id="speaker" name="speaker">
+          {% for key, name in speakers.items() %}<option value="{{ key }}">{{ name }} · Français</option>{% endfor %}
+        </select>
+        {% for key, label, unit in [('speed', 'Темп', '%'), ('volume', 'Громкость', '%'), ('pause', 'Пауза между фразами', 'мс')] %}
+          <div class="slider">
+            <label for="{{ key }}">{{ label }}</label>
+            <output id="{{ key }}-value" for="{{ key }}">{{ defaults[key] }} {{ unit }}</output>
+            <input id="{{ key }}" name="{{ key }}" type="range" min="{{ limits[key][0] }}" max="{{ limits[key][1] }}"
+                   step="{{ limits[key][2] }}" value="{{ defaults[key] }}" data-unit="{{ unit }}">
+          </div>
+        {% endfor %}
+        <button id="generate" type="submit" class="primary">Озвучить текст</button>
+      </section>
+    </form>
+
+    <p id="status" role="status" class="status" hidden></p>
+    <section class="card result" id="result" aria-labelledby="result-heading" hidden>
+      <div>
+        <h2 id="result-heading">Результат</h2>
+        <p id="audio-details" class="muted"></p>
+      </div>
+      <audio id="audio" controls preload="metadata" aria-label="Синтезированная речь"></audio>
+      <a id="download" class="secondary" download="lecture-fr.wav">Скачать WAV</a>
+    </section>
+
+    <section id="examples" class="examples" aria-labelledby="examples-heading">
+      <h2 id="examples-heading">Примеры сочинений</h2>
+      <div class="examples-grid">
+        {% for example in examples %}
+          <button type="button" class="card example" data-example="{{ loop.index0 }}">
+            <strong lang="fr">{{ example.title }}</strong>
+            <span lang="fr">{{ example.author }}</span>
+          </button>
+        {% endfor %}
+      </div>
+    </section>
+    <script type="application/json" id="example-data">{{ examples | tojson }}</script>
+  </main>
+</body>
+</html>

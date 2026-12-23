@@ -1,0 +1,29 @@
+{
+  "prince": {
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "paragraphs": [
+      "Le voyage du petit prince donne au lecteur l’occasion de regarder le monde des adultes avec étonnement. En décrivant des rencontres simples, Antoine de Saint-Exupéry propose une réflexion sur la valeur des liens que nous créons.",
+      "Les habitants des premières planètes sont absorbés par leur pouvoir, leurs chiffres ou leur réputation. Le héros s’intéresse davantage aux êtres qu’il rencontre. Le contraste entre ces attitudes souligne la solitude que produit une vie entièrement consacrée à soi-même.",
+      "Grâce au renard, le petit prince apprend que l’amitié se forme avec le temps. Sa rose lui paraît unique parce qu’il en a pris soin. Le récit présente ainsi la responsabilité comme une conséquence de l’attachement."
+    ]
+  },
+  "hugo": {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "paragraphs": [
+      "Dans Les Misérables, Victor Hugo étudie la manière dont la société juge les personnes qui ont vécu dans la pauvreté. Le parcours de Jean Valjean met en question la frontière entre la faute et l’exclusion.",
+      "À sa sortie du bagne, le personnage se heurte à la méfiance. La générosité de l’évêque lui permet pourtant d’imaginer une autre vie. Cet épisode donne un sens concret à la solidarité et montre qu’un geste individuel peut modifier un destin.",
+      "Le roman oppose le respect rigide de la loi à l’attention portée aux circonstances. À travers Jean Valjean et Javert, Hugo invite le lecteur à s’interroger sur la justice et le droit de changer."
+    ]
+  },
+  "moliere": {
+    "title": "Le Malade imaginaire",
+    "author": "Molière",
+    "paragraphs": [
+      "Dans Le Malade imaginaire, Molière transforme la peur de la maladie en sujet comique. Le personnage d’Argan croit aux médecins au point de leur laisser décider de sa vie et de celle de sa famille.",
+      "Les longs discours des médecins donnent une apparence savante à leurs raisonnements. Toinette, au contraire, s’appuie sur l’observation et le bon sens. Ses interventions rendent visibles la crédulité d’Argan et les intérêts des personnes qui l’entourent.",
+      "Le rire permet au spectateur de reconnaître ces abus sans interrompre le plaisir de la comédie. La pièce montre combien le langage peut impressionner quelqu’un qui cherche avant tout à être rassuré."
+    ]
+  }
+}

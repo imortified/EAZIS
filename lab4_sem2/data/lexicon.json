@@ -1,0 +1,3041 @@
+{
+  "description": "Учебный редактируемый словарь EN–FR. Переводы и формы подготовлены для лабораторной; сетевые сервисы не используются.",
+  "entries": [
+    {
+      "lemma": "text",
+      "translation": "texte",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "textes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "word",
+      "translation": "mot",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "mots"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "sentence",
+      "translation": "phrase",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "phrases"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "language",
+      "translation": "langue",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "langues"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "translation",
+      "translation": "traduction",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "traductions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "dictionary",
+      "translation": "dictionnaire",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "dictionnaires"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "result",
+      "translation": "résultat",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "résultats"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "study",
+      "translation": "étude",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "études"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "research",
+      "translation": "recherche",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "recherches"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "method",
+      "translation": "méthode",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "méthodes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "system",
+      "translation": "système",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "systèmes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "information",
+      "translation": "information",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "informations"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "datum",
+      "translation": "donnée",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "données"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "data",
+      "translation": "donnée",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "données"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "tool",
+      "translation": "outil",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "outils"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "model",
+      "translation": "modèle",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "modèles"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "sample",
+      "translation": "échantillon",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "échantillons"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "group",
+      "translation": "groupe",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "groupes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "year",
+      "translation": "année",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "années"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "day",
+      "translation": "jour",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "jours"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "time",
+      "translation": "temps",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "temps"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "person",
+      "translation": "personne",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "personnes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "book",
+      "translation": "livre",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "livres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "table",
+      "translation": "table",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "tables"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "example",
+      "translation": "exemple",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "exemples"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "question",
+      "translation": "question",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "questions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "answer",
+      "translation": "réponse",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "réponses"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "process",
+      "translation": "processus",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "processus"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "change",
+      "translation": "changement",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "changements"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "quality",
+      "translation": "qualité",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "qualités"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "number",
+      "translation": "nombre",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "nombres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "work",
+      "translation": "travail",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "m",
+      "forms": {
+        "plural": "travaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "part",
+      "translation": "partie",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "parties"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "area",
+      "translation": "zone",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "zones"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "image",
+      "translation": "image",
+      "pos": "NOUN",
+      "domain": "general",
+      "gender": "f",
+      "forms": {
+        "plural": "images"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "doctor",
+      "translation": "médecin",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "médecins"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "nurse",
+      "translation": "infirmier",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "infirmiers"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "patient",
+      "translation": "patient",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "patients"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "hospital",
+      "translation": "hôpital",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "hôpitaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "clinic",
+      "translation": "clinique",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "cliniques"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "treatment",
+      "translation": "traitement",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "traitements"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "medicine",
+      "translation": "médecine",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "médecines"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "health",
+      "translation": "santé",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "santés"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "record",
+      "translation": "dossier",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "dossiers"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "report",
+      "translation": "compte rendu",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "comptes rendus"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "test",
+      "translation": "examen",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "examens"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "blood",
+      "translation": "sang",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "sang"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "pressure",
+      "translation": "pression",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "pressions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "risk",
+      "translation": "risque",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "risques"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "disease",
+      "translation": "maladie",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "maladies"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "cell",
+      "translation": "cellule",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "cellules"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "adult",
+      "translation": "adulte",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "adultes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "child",
+      "translation": "enfant",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "enfants"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "woman",
+      "translation": "femme",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "femmes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "man",
+      "translation": "homme",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "hommes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "heart",
+      "translation": "cœur",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "cœurs"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "lung",
+      "translation": "poumon",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "poumons"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "sign",
+      "translation": "signe",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "signes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "symptom",
+      "translation": "symptôme",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "symptômes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "condition",
+      "translation": "affection",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "affections"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "examination",
+      "translation": "examen",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "examens"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "protocol",
+      "translation": "protocole",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "protocoles"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "measurement",
+      "translation": "mesure",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "mesures"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "observation",
+      "translation": "observation",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "observations"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "visit",
+      "translation": "visite",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "visites"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "appointment",
+      "translation": "rendez-vous",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "rendez-vous"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "care",
+      "translation": "soin",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "soins"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "effect",
+      "translation": "effet",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "effets"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "researcher",
+      "translation": "chercheur",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "chercheurs"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "painting",
+      "translation": "tableau",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "tableaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "picture",
+      "translation": "image",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "images"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "landscape",
+      "translation": "paysage",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "paysages"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "portrait",
+      "translation": "portrait",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "portraits"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "artist",
+      "translation": "artiste",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "artistes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "painter",
+      "translation": "peintre",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "peintres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "gallery",
+      "translation": "galerie",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "galeries"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "museum",
+      "translation": "musée",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "musées"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "colour",
+      "translation": "couleur",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "couleurs"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "color",
+      "translation": "couleur",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "couleurs"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "light",
+      "translation": "lumière",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "lumières"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "shadow",
+      "translation": "ombre",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "ombres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "composition",
+      "translation": "composition",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "compositions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "brush",
+      "translation": "pinceau",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "pinceaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "brushstroke",
+      "translation": "touche",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "touches"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "line",
+      "translation": "ligne",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "lignes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "surface",
+      "translation": "surface",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "surfaces"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "space",
+      "translation": "espace",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "espaces"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "viewer",
+      "translation": "spectateur",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "spectateurs"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "impression",
+      "translation": "impression",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "impressions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "figure",
+      "translation": "figure",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "figures"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "form",
+      "translation": "forme",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "formes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "background",
+      "translation": "arrière-plan",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "arrière-plans"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "foreground",
+      "translation": "premier plan",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "premiers plans"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "detail",
+      "translation": "détail",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "détails"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "exhibition",
+      "translation": "exposition",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "expositions"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "work",
+      "translation": "œuvre",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "œuvres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "art",
+      "translation": "art",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "arts"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "paint",
+      "translation": "peinture",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "peintures"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "texture",
+      "translation": "texture",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "textures"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "balance",
+      "translation": "équilibre",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "équilibres"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "contrast",
+      "translation": "contraste",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "contrastes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "rhythm",
+      "translation": "rythme",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "rythmes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "shape",
+      "translation": "forme",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "formes"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "river",
+      "translation": "rivière",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "rivières"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "boat",
+      "translation": "bateau",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "m",
+      "forms": {
+        "plural": "bateaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "small",
+      "translation": "petit",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "petite"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "large",
+      "translation": "grand",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "grande"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "big",
+      "translation": "grand",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "grande"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "good",
+      "translation": "bon",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "bonne"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "new",
+      "translation": "nouveau",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "nouvelle",
+        "plural": "nouveaux"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "old",
+      "translation": "ancien",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "ancienne"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "important",
+      "translation": "important",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "importante"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "modern",
+      "translation": "moderne",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "moderne"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "clinical",
+      "translation": "clinique",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "clinique"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "medical",
+      "translation": "médical",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "médicale",
+        "plural": "médicaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "complete",
+      "translation": "complet",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "complète"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "clear",
+      "translation": "clair",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "claire"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "reliable",
+      "translation": "fiable",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "fiable"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "effective",
+      "translation": "efficace",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "efficace"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "healthy",
+      "translation": "sain",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "saine"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "careful",
+      "translation": "attentif",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "attentive"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "recent",
+      "translation": "récent",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "récente"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "public",
+      "translation": "public",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "publique"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "red",
+      "translation": "rouge",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "rouge"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "blue",
+      "translation": "bleu",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "bleue"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "warm",
+      "translation": "chaud",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "chaude"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "cool",
+      "translation": "frais",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "fraîche"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "bright",
+      "translation": "lumineux",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "lumineuse"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "dark",
+      "translation": "sombre",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "sombre"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "quiet",
+      "translation": "calme",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "calme"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "different",
+      "translation": "différent",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "différente"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "simple",
+      "translation": "simple",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "simple"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "complex",
+      "translation": "complexe",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "complexe"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "central",
+      "translation": "central",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "centrale",
+        "plural": "centraux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "empty",
+      "translation": "vide",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "vide"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "visual",
+      "translation": "visuel",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "visuelle"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "regular",
+      "translation": "régulier",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "régulière"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "human",
+      "translation": "humain",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "humaine"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "natural",
+      "translation": "naturel",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "naturelle"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "beautiful",
+      "translation": "beau",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "belle",
+        "plural": "beaux"
+      },
+      "position": "before"
+    },
+    {
+      "lemma": "strong",
+      "translation": "fort",
+      "pos": "ADJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "feminine": "forte"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "examine",
+      "translation": "examiner",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "examiné"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "study",
+      "translation": "étudier",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "étudié"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "analyse",
+      "translation": "analyser",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "analysé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "analyze",
+      "translation": "analyser",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "analysé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "compare",
+      "translation": "comparer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "comparé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "observe",
+      "translation": "observer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "observé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "present",
+      "translation": "présenter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "présenté"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "show",
+      "translation": "montrer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "montré"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "explain",
+      "translation": "expliquer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "expliqué"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "use",
+      "translation": "utiliser",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "utilisé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "evaluate",
+      "translation": "évaluer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "évalué"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "improve",
+      "translation": "améliorer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "amélioré"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "identify",
+      "translation": "identifier",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "identifié"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "check",
+      "translation": "vérifier",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "vérifié"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "record",
+      "translation": "enregistrer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "enregistré"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "report",
+      "translation": "signaler",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "signalé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "collect",
+      "translation": "collecter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "collecté"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "test",
+      "translation": "tester",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "testé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "help",
+      "translation": "aider",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "aidé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "treat",
+      "translation": "traiter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "traité"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "measure",
+      "translation": "mesurer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "mesuré"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "organize",
+      "translation": "organiser",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "organisé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "organise",
+      "translation": "organiser",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "organisé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "create",
+      "translation": "créer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "créé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "look",
+      "translation": "regarder",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "regardé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "discuss",
+      "translation": "discuter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "discuté"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "represent",
+      "translation": "représenter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "représenté"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "connect",
+      "translation": "relier",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "relié"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "limit",
+      "translation": "limiter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "limité"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "confirm",
+      "translation": "confirmer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "confirmé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "document",
+      "translation": "documenter",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "documenté"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "prepare",
+      "translation": "préparer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "préparé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "keep",
+      "translation": "garder",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "gardé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "search",
+      "translation": "chercher",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "cherché"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "participate",
+      "translation": "participer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "participé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "demonstrate",
+      "translation": "démontrer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "démontré"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "notice",
+      "translation": "remarquer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "remarqué"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "draw",
+      "translation": "dessiner",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "dessiné"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "develop",
+      "translation": "développer",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "participle": "développé"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "be",
+      "translation": "être",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "suis",
+        "present_2sg": "es",
+        "present_3sg": "est",
+        "present_1pl": "sommes",
+        "present_2pl": "êtes",
+        "present_3pl": "sont",
+        "past_1sg": "étais",
+        "past_2sg": "étais",
+        "past_3sg": "était",
+        "past_1pl": "étions",
+        "past_2pl": "étiez",
+        "past_3pl": "étaient"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "be",
+      "translation": "être",
+      "pos": "AUX",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "suis",
+        "present_2sg": "es",
+        "present_3sg": "est",
+        "present_1pl": "sommes",
+        "present_2pl": "êtes",
+        "present_3pl": "sont",
+        "past_1sg": "étais",
+        "past_2sg": "étais",
+        "past_3sg": "était",
+        "past_1pl": "étions",
+        "past_2pl": "étiez",
+        "past_3pl": "étaient"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "have",
+      "translation": "avoir",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "ai",
+        "present_2sg": "as",
+        "present_3sg": "a",
+        "present_1pl": "avons",
+        "present_2pl": "avez",
+        "present_3pl": "ont"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "have",
+      "translation": "avoir",
+      "pos": "AUX",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "ai",
+        "present_2sg": "as",
+        "present_3sg": "a",
+        "present_1pl": "avons",
+        "present_2pl": "avez",
+        "present_3pl": "ont"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "do",
+      "translation": "faire",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "fais",
+        "present_2sg": "fais",
+        "present_3sg": "fait",
+        "present_1pl": "faisons",
+        "present_2pl": "faites",
+        "present_3pl": "font"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "do",
+      "translation": "faire",
+      "pos": "AUX",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "fais",
+        "present_2sg": "fais",
+        "present_3sg": "fait",
+        "present_1pl": "faisons",
+        "present_2pl": "faites",
+        "present_3pl": "font"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "make",
+      "translation": "faire",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "fais",
+        "present_2sg": "fais",
+        "present_3sg": "fait",
+        "present_1pl": "faisons",
+        "present_2pl": "faites",
+        "present_3pl": "font"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "see",
+      "translation": "voir",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "vois",
+        "present_2sg": "vois",
+        "present_3sg": "voit",
+        "present_1pl": "voyons",
+        "present_2pl": "voyez",
+        "present_3pl": "voient"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "paint",
+      "translation": "peindre",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "peins",
+        "present_2sg": "peins",
+        "present_3sg": "peint",
+        "present_1pl": "peignons",
+        "present_2pl": "peignez",
+        "present_3pl": "peignent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "write",
+      "translation": "écrire",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "écris",
+        "present_2sg": "écris",
+        "present_3sg": "écrit",
+        "present_1pl": "écrivons",
+        "present_2pl": "écrivez",
+        "present_3pl": "écrivent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "read",
+      "translation": "lire",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "lis",
+        "present_2sg": "lis",
+        "present_3sg": "lit",
+        "present_1pl": "lisons",
+        "present_2pl": "lisez",
+        "present_3pl": "lisent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "describe",
+      "translation": "décrire",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "décris",
+        "present_2sg": "décris",
+        "present_3sg": "décrit",
+        "present_1pl": "décrivons",
+        "present_2pl": "décrivez",
+        "present_3pl": "décrivent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "understand",
+      "translation": "comprendre",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "comprends",
+        "present_2sg": "comprends",
+        "present_3sg": "comprend",
+        "present_1pl": "comprenons",
+        "present_2pl": "comprenez",
+        "present_3pl": "comprennent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "can",
+      "translation": "pouvoir",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "peux",
+        "present_2sg": "peux",
+        "present_3sg": "peut",
+        "present_1pl": "pouvons",
+        "present_2pl": "pouvez",
+        "present_3pl": "peuvent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "can",
+      "translation": "pouvoir",
+      "pos": "AUX",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "peux",
+        "present_2sg": "peux",
+        "present_3sg": "peut",
+        "present_1pl": "pouvons",
+        "present_2pl": "pouvez",
+        "present_3pl": "peuvent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "must",
+      "translation": "devoir",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "dois",
+        "present_2sg": "dois",
+        "present_3sg": "doit",
+        "present_1pl": "devons",
+        "present_2pl": "devez",
+        "present_3pl": "doivent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "must",
+      "translation": "devoir",
+      "pos": "AUX",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "dois",
+        "present_2sg": "dois",
+        "present_3sg": "doit",
+        "present_1pl": "devons",
+        "present_2pl": "devez",
+        "present_3pl": "doivent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "go",
+      "translation": "aller",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "vais",
+        "present_2sg": "vas",
+        "present_3sg": "va",
+        "present_1pl": "allons",
+        "present_2pl": "allez",
+        "present_3pl": "vont"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "include",
+      "translation": "inclure",
+      "pos": "VERB",
+      "domain": "general",
+      "gender": "",
+      "forms": {
+        "present_1sg": "inclus",
+        "present_2sg": "inclus",
+        "present_3sg": "inclut",
+        "present_1pl": "incluons",
+        "present_2pl": "incluez",
+        "present_3pl": "incluent"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "the",
+      "translation": "le",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "a",
+      "translation": "un",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "an",
+      "translation": "un",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "this",
+      "translation": "ce",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "that",
+      "translation": "ce",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "these",
+      "translation": "ces",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "those",
+      "translation": "ces",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "my",
+      "translation": "mon",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "your",
+      "translation": "votre",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "his",
+      "translation": "son",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "her",
+      "translation": "son",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "our",
+      "translation": "notre",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "their",
+      "translation": "leur",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "some",
+      "translation": "des",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "each",
+      "translation": "chaque",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "all",
+      "translation": "tous",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "both",
+      "translation": "les deux",
+      "pos": "DET",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "i",
+      "translation": "je",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "you",
+      "translation": "vous",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "he",
+      "translation": "il",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "she",
+      "translation": "elle",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "it",
+      "translation": "il",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "we",
+      "translation": "nous",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "they",
+      "translation": "ils",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "me",
+      "translation": "moi",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "us",
+      "translation": "nous",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "them",
+      "translation": "eux",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "who",
+      "translation": "qui",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "which",
+      "translation": "qui",
+      "pos": "PRON",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "of",
+      "translation": "de",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "in",
+      "translation": "dans",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "at",
+      "translation": "à",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "to",
+      "translation": "à",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "on",
+      "translation": "sur",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "with",
+      "translation": "avec",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "without",
+      "translation": "sans",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "for",
+      "translation": "pour",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "from",
+      "translation": "de",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "by",
+      "translation": "par",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "between",
+      "translation": "entre",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "through",
+      "translation": "à travers",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "before",
+      "translation": "avant",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "after",
+      "translation": "après",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "about",
+      "translation": "sur",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "under",
+      "translation": "sous",
+      "pos": "ADP",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "and",
+      "translation": "et",
+      "pos": "CCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "or",
+      "translation": "ou",
+      "pos": "CCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "but",
+      "translation": "mais",
+      "pos": "CCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "because",
+      "translation": "parce que",
+      "pos": "SCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "if",
+      "translation": "si",
+      "pos": "SCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "that",
+      "translation": "que",
+      "pos": "SCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "when",
+      "translation": "quand",
+      "pos": "SCONJ",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "not",
+      "translation": "pas",
+      "pos": "PART",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "n't",
+      "translation": "pas",
+      "pos": "PART",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "very",
+      "translation": "très",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "also",
+      "translation": "aussi",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "often",
+      "translation": "souvent",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "carefully",
+      "translation": "attentivement",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "clearly",
+      "translation": "clairement",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "well",
+      "translation": "bien",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "together",
+      "translation": "ensemble",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "here",
+      "translation": "ici",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "there",
+      "translation": "là",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "now",
+      "translation": "maintenant",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "then",
+      "translation": "ensuite",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "only",
+      "translation": "seulement",
+      "pos": "ADV",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "one",
+      "translation": "un",
+      "pos": "NUM",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "two",
+      "translation": "deux",
+      "pos": "NUM",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "three",
+      "translation": "trois",
+      "pos": "NUM",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "four",
+      "translation": "quatre",
+      "pos": "NUM",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "five",
+      "translation": "cinq",
+      "pos": "NUM",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "paris",
+      "translation": "Paris",
+      "pos": "PROPN",
+      "domain": "general",
+      "gender": "",
+      "forms": {},
+      "position": "after"
+    },
+    {
+      "lemma": "blood pressure",
+      "translation": "pression artérielle",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "pressions artérielles"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "blood test",
+      "translation": "analyse de sang",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "analyses de sang"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "clinical study",
+      "translation": "étude clinique",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "f",
+      "forms": {
+        "plural": "études cliniques"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "clinical trial",
+      "translation": "essai clinique",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "essais cliniques"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "medical record",
+      "translation": "dossier médical",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "dossiers médicaux"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "side effect",
+      "translation": "effet secondaire",
+      "pos": "NOUN",
+      "domain": "medicine",
+      "gender": "m",
+      "forms": {
+        "plural": "effets secondaires"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "oil painting",
+      "translation": "peinture à l'huile",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "peintures à l'huile"
+      },
+      "position": "after"
+    },
+    {
+      "lemma": "work of art",
+      "translation": "œuvre d'art",
+      "pos": "NOUN",
+      "domain": "art",
+      "gender": "f",
+      "forms": {
+        "plural": "œuvres d'art"
+      },
+      "position": "after"
+    }
+  ]
+}

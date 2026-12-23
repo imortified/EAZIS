@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="intro">
+  <div class="eyebrow">СЛОВАРНЫЙ И НЕЙРОСЕТЕВОЙ ПЕРЕВОД</div>
+  <h1>От английского текста<br>к французскому переводу</h1>
+  <p>Переведите текст, изучите частоты слов и посмотрите синтаксическое дерево предложения.</p>
+</section>
+<section class="card">
+  <h2>Исходный текст</h2>
+  <form action="{{ url_for('translate_document') }}" method="post" enctype="multipart/form-data" data-processing>
+    <input type="hidden" name="csrf" value="{{ csrf_token }}">
+    <div class="row">
+      <label class="grow">Название<input name="title" maxlength="160" placeholder="Например, клиническое исследование" value="{{ selected.title if selected else '' }}"></label>
+      <label>Предметная область<select name="domain">{% for value, label in domains.items() %}<option value="{{ value }}" {% if selected and selected.domain == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    </div>
+    <label>Метод перевода<select name="method">{% for value, label in methods.items() %}<option value="{{ value }}">{{ label }}</option>{% endfor %}</select></label>
+    <p class="hint">Словарный метод применяет явные правила. MarianMT переводит предложения целиком и показывает оба варианта для сравнения; первый запуск загружает модель в память.{% if not neural_ready %} Файлы MarianMT пока не установлены — инструкция в разделе «Помощь».{% endif %}</p>
+    <label>Текст на английском<textarea name="text" rows="8" maxlength="30000" lang="en" placeholder="The doctor examines the patient. The clinical study is important.">{{ sample }}</textarea></label>
+    <div class="row space">
+      <label class="grow">Или загрузите документ<input name="file" type="file" accept=".txt,.md,.html,.htm,.pdf,.docx"><span class="hint">TXT, MD, HTML, DOCX или PDF с текстовым слоем · до 8 МиБ. Если выбран файл, используется его содержимое.</span></label>
+      <button type="submit" {% if model_error %}disabled{% endif %}>Перевести EN → FR</button>
+    </div>
+    <p class="hint">В словарном режиме неизвестные слова сохраняются по-английски. MarianMT может переводить слова вне нашего словаря. Покрытие словаря не означает точность перевода.</p>
+  </form>
+</section>
+<section class="card">
+  <h2>Примеры для показа</h2>
+  <div class="example-grid">{% for example in examples %}<a class="example" href="{{ url_for('index', example=example.id) }}"><span>{{ domains[example.domain] }}</span><strong>{{ example.title }}</strong><small>{{ example.description }}</small></a>{% endfor %}</div>
+</section>
+{% if history %}<section class="card"><h2>Последние переводы</h2><div class="table-scroll"><table><thead><tr><th>Документ</th><th>Область</th><th>Сохранён, UTC</th></tr></thead><tbody>{% for item in history %}<tr><td><a href="{{ url_for('translation_view', translation_id=item.id) }}">{{ item.title }}</a></td><td>{{ domains[item.domain] }}</td><td>{{ item.created }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% endblock %}

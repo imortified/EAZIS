@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Распознавание речи · Лабораторная № 9</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="{{ url_for('index') }}">Распознавание речи</a>
+      <nav aria-label="Разделы страницы"><a href="#commands">Команды</a><a href="#essay">Сочинение</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-head">
+      <h1>Распознавание речи</h1>
+      <p>Голосовое управление сочинениями по французской литературе</p>
+    </div>
+    <div class="workspace">
+      <section class="card capture" aria-labelledby="input-heading">
+        <h2 id="input-heading">Источник речи</h2>
+        <label for="language" class="field-label">Язык распознавания</label>
+        <select id="language">
+          {% for key, label in languages.items() %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+        </select>
+        <div class="capture-buttons">
+          <button type="button" class="primary" id="start">Записать с микрофона</button>
+          <button type="button" class="primary stop" id="stop" hidden>Остановить и распознать</button>
+          <label for="file" id="file-label" class="secondary file-label">Загрузить WAV</label>
+          <input type="file" id="file" accept=".wav,audio/wav,audio/x-wav" class="file-input">
+        </div>
+        <p class="muted hint">До {{ max_seconds }} секунд. Для команды произнесите одну фразу и остановите запись.</p>
+        <div class="sample-row">
+          <label for="sample" class="field-label">Готовая запись</label>
+          <select id="sample"></select>
+          <button type="button" class="secondary" id="play-demo">Распознать пример</button>
+        </div>
+        <audio id="audio" controls preload="metadata" aria-label="Входная запись" hidden></audio>
+        <p id="status" role="status" class="status" hidden></p>
+        <section id="result" class="result" aria-labelledby="result-heading" hidden>
+          <h3 id="result-heading">Результат распознавания</h3>
+          <p id="transcript" class="transcript"></p>
+          <p id="reaction" class="reaction" aria-live="polite"></p>
+          <p id="details" class="muted hint"></p>
+        </section>
+      </section>
+      <section class="card commands" id="commands" aria-labelledby="commands-heading">
+        <h2 id="commands-heading">Голосовые команды</h2>
+        <p class="muted hint">Отметь операции, которые могут срабатывать после распознавания.</p>
+        {% for key, label in operations.items() %}
+          <label class="operation">
+            <input type="checkbox" name="operation" value="{{ key }}" checked>
+            <span><strong data-phrase="{{ key }}" lang="fr">{{ phrases.fr[key][0] }}</strong><small>{{ label }}</small></span>
+          </label>
+        {% endfor %}
+      </section>
+    </div>
+    <section class="card essay" id="essay" aria-labelledby="essay-heading">
+      <div class="essay-head">
+        <div>
+          <h2 id="essay-heading" lang="fr"></h2>
+          <p class="muted" id="essay-author" lang="fr"></p>
+        </div>
+        <button type="button" class="secondary" id="show-full" hidden>Показать весь текст</button>
+      </div>
+      <p id="essay-note" class="essay-note" role="status" hidden></p>
+      <div id="essay-text" lang="fr"></div>
+    </section>
+    <script type="application/json" id="config">{{ {"phrases": phrases, "essays": essays, "max_seconds": max_seconds, "max_bytes": max_bytes, "api_url": url_for('recognize'), "demo_url": url_for('demo', sample='_sample_'), "pcm_url": url_for('static', filename='pcm-recorder.js')} | tojson }}</script>
+  </main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+[
+  {"id":"consultation","title":"Медицинская консультация","domain":"medicine","file":"medicine_consultation.txt","description":"Простой перевод, фраза blood test и формы глаголов"},
+  {"id":"research","title":"Клиническое исследование","domain":"medicine","file":"medicine_research.txt","description":"Согласование, порядок прилагательных и отрицание"},
+  {"id":"landscape","title":"Описание пейзажа","domain":"art","file":"art_landscape.txt","description":"Прилагательные, цвета и их согласование"},
+  {"id":"gallery","title":"Художественная галерея","domain":"art","file":"art_gallery.txt","description":"Словосочетания и значение work в области искусства"},
+  {"id":"unknown","title":"Пополнение словаря","domain":"medicine","file":"unknown_word.txt","description":"Неизвестное слово и его добавление через CSV"}
+]
